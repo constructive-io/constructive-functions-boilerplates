@@ -98,8 +98,7 @@ for (const dir of FEATURE_TEMPLATES) {
   if (manifest.image !== `features/${NAME}`) {
     problems.push(
       `${rel}: image is ${JSON.stringify(manifest.image)}, expected "features/${NAME}" — ` +
-        'constructive-functions publishes ghcr.io/constructive-io/features/<name>, ' +
-        'so anything else names an image nothing builds'
+        'the template expects ghcr.io/constructive-io/features/<name>'
     );
   }
   if (!manifest.requires) {

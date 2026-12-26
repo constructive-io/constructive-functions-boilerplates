@@ -112,8 +112,7 @@ handlers/pages/handler.json    the routes a browser lands on "type": "node-page"
 ```
 
 The nested manifest declares its own `image`, and the platform generates and
-builds it as one. `features/auth` in constructive-functions is the reference —
-one page image serving four landings, each redirecting with the tenant's session
-cookie. Note that `route` and `accessChannels` are per **method**, not per
-feature: `features/checkout` serves `checkout:session` at `/session` over `sync`
-and `checkout:callback` at `/callback` as a page, from one feature.
+builds it as one. See `functions/checkout` in constructive-db for an example.
+`route` and `accessChannels` are per **method**, not per feature: checkout serves
+`checkout:session` at `/session` over `sync` and `checkout:callback` at
+`/callback` as a page, from one feature.

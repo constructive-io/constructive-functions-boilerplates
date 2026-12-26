@@ -1,7 +1,7 @@
 # constructive-functions-boilerplates
 
 The templates `fun init` scaffolds from: a **feature** in
-[constructive-functions](https://github.com/constructive-io/constructive-functions)
+[constructive-db's `functions/` tree](https://github.com/constructive-io/constructive-db/tree/main/functions)
 — its function, its `handler.json`, and the test that runs it end to end — or a
 **platform handler** in constructive-db's own `functions/handlers/`.
 
@@ -88,7 +88,7 @@ from it and the template's own suite registers from the same file
 describe themselves differently.
 
 A feature's `image` is its own path, `features/<name>`: that is what
-constructive-functions publishes, as
+the template expects to be published as
 `ghcr.io/constructive-io/features/<name>`, so a manifest naming anything else
 names an image nothing builds. (A platform handler in constructive-db keeps the
 `fn-<name>` form it has always had.)
